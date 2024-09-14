@@ -21,5 +21,5 @@
 
 ### Additional Information
 - [Contributing](https://github.com/GEOSS-UNISS/POSER/wiki/Contributing)
-- [License](https://github.com/GEOSS-UNISS/POSER?tab=MIT-1-ov-file)
+- [License](https://github.com/GEOSS-UNISS/POSER/wiki/License)
 - [Acknowledgements](https://github.com/GEOSS-UNISS/POSER/wiki/Acknowledgements)
