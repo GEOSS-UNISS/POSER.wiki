@@ -1,4 +1,4 @@
-## Installation
+## Installation ⚙️
 
 1. **Install Blender**
    - Download and install Blender from [here](https://www.blender.org/download/).
