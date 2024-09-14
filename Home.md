@@ -1,4 +1,4 @@
-# POSER: oPen sOurce Simulation for tEaching and tRaining in Underwater Photogrammetry
+# POSER: oPen sOurce Simulation for tEaching and tRaining in Underwater Photogrammetry 🐠📷
 
 ## Table of Contents
 ### Project Overview
