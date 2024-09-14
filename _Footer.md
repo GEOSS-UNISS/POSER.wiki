@@ -2,10 +2,10 @@
 
 ## POSER: Open Source Simulation Platform for Underwater Photogrammetry
 
-- [Project GitHub](https://github.com/your-repo-link)  
-- [Contributing Guidelines](https://github.com/your-repo-link/contributing)  
-- [Report Issues](https://github.com/your-repo-link/issues)  
-- [License](https://github.com/your-repo-link/blob/main/LICENSE)  
+- [Project GitHub](https://github.com/GEOSS-UNISS/POSER)  
+- [Contributing Guidelines](https://github.com/GEOSS-UNISS/POSER/wiki/Contributing)  
+- [Report Issues](https://github.com/GEOSS-UNISS/POSER/issues)  
+- [License](https://github.com/GEOSS-UNISS/POSER/tree/main?tab=MIT-1-ov-file)  
 
 ### Acknowledgements  
 POSER is funded by the ISPRS ECBI 2024 program. We thank all contributors and supporting institutions for their dedication.
