@@ -15,14 +15,14 @@ This module explores how accuracy can be affected by various factors in underwat
 - **Systematic Errors:** Investigate the impact of unmodeled refractive effects, such as entrance pupil (EP) offset and its effects on image accuracy.
 - **Simulated Experiments:** Perform simulations with wide-angle lenses and flat ports to observe errors in 3D reconstruction. Analyze results from a nadir network to understand the impact of systematic errors on measurement accuracy.
 
-<p float="left">
+<p float="center">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image24.png" height="300" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image25.png" height="300" />
 </p>
 
 *3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
 
-<p float="left">
+<p float="center">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image27.png" height="180" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image28.png" height="180" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image29.png" height="180" />
@@ -36,6 +36,12 @@ The Dive Safety Training module focuses on ensuring safe SCUBA diving practices 
 - **Decompression Sickness (DCS):** Understand the risks associated with prolonged exposure to high pressures and the importance of adhering to non-decompression limits (NDL).
 - **Dive Planning:** Learn to plan dives based on depth, time, and breathing gas consumption. Use POSER’s Python API to export dive profiles and analyze them using dive logging software like Subsurface.
 - **Real-World Scenarios:** Examine simulated dive profiles for specific underwater surveys to ensure safety and gas consumption efficiency. This includes planning dives with optimal tank sizes and ascent rates.
+
+<p float="center">
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image30.png" height="300" />
+</p>
+
+*3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
 
 ---
 
