@@ -9,6 +9,13 @@ The Imaging Basics module introduces fundamental concepts in underwater photogra
 - **Camera Sensor and Lens Selection:** Learn how to choose appropriate camera settings to achieve desired GSD and image detail.
 - **Interactive Exercises:** Engage with precompiled Blender files to adjust camera distance and observe changes in GSD and image resolution. This hands-on exercise uses real-world examples, such as coral reef models from the Moorea Idea Project, to demonstrate concepts.
 
+<p float="center">
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image9.png" height="300" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image10.png" height="300" />
+</p>
+
+*An example of a subsea metrology scene in POSER where different lighting configurations, turbidity levels, and geometry of the pressure housing ports can be tested. A cube around the camera used is introduced for rendering purposes, allowing testing volumetric scattering and absorption (left) more efficiently. The resulting image is characterized by limited visibility and a green strong color cast (right).*
+
 ### 2. **Accuracy Degradation** 🧩
 
 This module explores how accuracy can be affected by various factors in underwater photogrammetry. Users will learn about:
