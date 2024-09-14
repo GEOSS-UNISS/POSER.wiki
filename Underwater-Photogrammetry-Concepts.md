@@ -36,12 +36,12 @@ Water quality has a direct influence on image clarity, contrast, and color. In u
 - **Selective Wavelength Absorption:** Water absorbs different light wavelengths at varying rates, leading to color shifts. For example, blue hues dominate in tropical waters, while green hues are more common in lake environments.
 
 <p float="left">
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image20.png" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image21.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image20.png" width="400" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image21.png" width="400" />
 </p>
 <p float="left">
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image22.jpeg" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image23.jpeg" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image22.jpeg" width="400" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image23.jpeg" width="400" />
 </p>
 
 By simulating these effects, POSER helps users understand how water quality impacts underwater imagery and teaches methods to adjust camera settings for better image acquisition.
