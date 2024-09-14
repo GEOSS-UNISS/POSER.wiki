@@ -1,7 +1,5 @@
 # POSER: oPen sOurce Simulation for tEaching and tRaining in Underwater Photogrammetry 🐠📷
 
-## [Home](Home) 🏠
-
 ### Project Overview
 - [📘 Introduction](https://github.com/GEOSS-UNISS/POSER/wiki/Introduction)
 - [⭐ Key Features](https://github.com/GEOSS-UNISS/POSER/wiki/Key-Features)
