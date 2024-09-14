@@ -15,9 +15,9 @@
 - [📷 Camera Calibration](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#4-camera-calibration-)
 
 ### [Learning Modules](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules) 🧠
-- [📏 Imaging Basics](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#1-imaging-basics)
-- [🧩 Accuracy Degradation](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#2-accuracy-degradation)
-- [🏊‍♂️ Dive Safety Training](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#3-dive-safety-training)
+- [📏 Imaging Basics](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#1-imaging-basics-)
+- [🧩 Accuracy Degradation](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#2-accuracy-degradation-)
+- [🏊‍♂️ Dive Safety Training](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#3-dive-safety-training-%EF%B8%8F)
 
 ### Additional Information
 - [🤝 Contributing](https://github.com/GEOSS-UNISS/POSER/wiki/Contributing)
