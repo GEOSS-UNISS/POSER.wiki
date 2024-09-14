@@ -1,4 +1,4 @@
-## License
+## License 📜
 
 POSER is licensed under the MIT License. This open-source license allows you to freely use, modify, and distribute the software with minimal restrictions. Here’s a summary of the terms:
 
