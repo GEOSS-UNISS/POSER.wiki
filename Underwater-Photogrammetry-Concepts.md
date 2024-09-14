@@ -44,6 +44,8 @@ Water quality has a direct influence on image clarity, contrast, and color. In u
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image23.jpeg" width="400" />
 </p>
 
+*Example of reduced contrast due to wavelength selective absorption and scattering.*
+
 By simulating these effects, POSER helps users understand how water quality impacts underwater imagery and teaches methods to adjust camera settings for better image acquisition.
 
 ### 3. **Water Caustics** 💧
