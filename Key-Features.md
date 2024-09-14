@@ -1,4 +1,4 @@
-## Key Features
+## Key Features ⭐
 
 POSER offers a comprehensive set of tools and simulation features designed to facilitate underwater photogrammetry training and research. Below are the key highlights:
 
