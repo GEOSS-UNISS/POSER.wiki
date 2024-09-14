@@ -7,6 +7,7 @@ POSER (oPen sOurce Simulation platform for tEaching and tRaining underwater phot
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image2.jpeg" height="200" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image3.jpeg" height="200" />
 </p>
+
 *The ISPRS POSER project will use a mix of reality-based and simulated underwater environments to support teaching the main aspects and challenges encountered in underwater photogrammetry. A calibration test object (left, Menna et al., 2017) is virtually inserted in an underwater 3D scene in Blender (center and right) to simulate an underwater calibration of a camera enclosed in a waterproof housing mounting a flat port. The simulated images are generated using a physically based ray-tracing approach that can accurately simulate physical phenomena such as refraction, scattering, backscattering, and volumetric absorption. The resulting image (right) shows heavy pincushion radial distortions and a dominant bluish color.*
 
 ### Background 🔍
