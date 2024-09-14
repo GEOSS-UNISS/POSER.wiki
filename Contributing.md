@@ -1,4 +1,4 @@
-## Contributing
+## Contributing 🤝
 
 We welcome contributions to the POSER project! Whether you're fixing bugs, adding features, or improving documentation, your input is valuable. To get started, please follow these guidelines:
 
