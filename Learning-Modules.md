@@ -22,6 +22,14 @@ This module explores how accuracy can be affected by various factors in underwat
 
 *3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
 
+<p float="left">
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image27.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image28.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image29.png" height="200" />
+</p>
+
+*3D deformations caused by a flat port with nadir network.*
+
 ### 3. **Dive Safety Training** 🏊‍♂️
 
 The Dive Safety Training module focuses on ensuring safe SCUBA diving practices during underwater photogrammetry surveys. This module covers:
