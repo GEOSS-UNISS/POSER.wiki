@@ -4,8 +4,8 @@ POSER (oPen sOurce Simulation platform for tEaching and tRaining underwater phot
 
 <p float="left">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image1.png" width="33%" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image2.jpg" width="33%" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image3.jpg" width="33%" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image2.jpeg" width="33%" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image3.jpeg" width="33%" />
 </p>
 
 ### Background 🔍
