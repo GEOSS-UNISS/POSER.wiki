@@ -1,4 +1,4 @@
-## Acknowledgements
+## Acknowledgements 🙏
 
 POSER is funded by the ISPRS Educational and Capacity Building Initiatives (ECBI) 2024 program. We extend our gratitude to the following individuals and organizations for their support and contributions:
 
