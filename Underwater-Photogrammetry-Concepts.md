@@ -5,18 +5,23 @@ POSER is designed to introduce users to the critical aspects of underwater photo
 ### 1. **Refraction and Ports** 🔬
 Refraction plays a significant role in underwater imaging, as the interface between air, water, and the camera's port distorts light paths. POSER simulates the following port types to study their effects on image geometry and focus:
 - **Flat Ports:** Cause light to bend, introducing distortions and chromatic aberrations, especially near the image edges. They are modeled with the Index of Refraction (IOR) for air, glass, and water.
+
 <p float="left">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image11.png" height="200" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image12.png" height="200" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image13.png" height="200" />
 </p>
+
 - **Dome Ports:** Minimize distortion but create field curvature, impacting image sharpness across the frame. The entrance pupil (EP) positioning is crucial for avoiding misalignments that degrade image quality.
+
 <p float="left">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image14.png" height="200" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image15.png" height="200" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image16.png" height="200" />
 </p>
+
 - **Cylindrical Ports:** Commonly used in small ROVs (Remotely Operated Vehicles), cylindrical ports introduce more complex distortions such as astigmatism and field curvature.
+
 <p float="left">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image17.png" height="200" />
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image18.png" height="200" />
