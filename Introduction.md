@@ -3,9 +3,9 @@
 POSER (oPen sOurce Simulation platform for tEaching and tRaining underwater photogrammetry) is an open-source platform designed to facilitate the education and training of underwater photogrammetry techniques. Funded by the ISPRS Educational and Capacity Building Initiatives (ECBI), POSER aims to provide users with a robust tool for understanding and mastering underwater imaging and photogrammetry.
 
 <p float="left">
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image1.png" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image2.jpeg" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image3.jpeg" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image1.png" style="height: 200px; width: auto; display: inline-block;" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image2.jpeg" style="height: 200px; width: auto; display: inline-block;" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image3.jpeg" style="height: 200px; width: auto; display: inline-block;" />
 </p>
 
 ### Background 🔍
