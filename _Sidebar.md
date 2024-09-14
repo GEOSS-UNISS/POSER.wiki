@@ -2,8 +2,8 @@
 
 ## [Home](Home)
 
-### [Project Overview](https://github.com/GEOSS-UNISS/POSER/wiki/Overview)
-- [Introduction](Home#overview)
+### Project Overview
+- [Introduction](https://github.com/GEOSS-UNISS/POSER/wiki/Introduction)
 - [Key Features](https://github.com/GEOSS-UNISS/POSER/wiki/Key-Features)
 - [Installation](https://github.com/GEOSS-UNISS/POSER/wiki/Installation)
 - [Usage](https://github.com/GEOSS-UNISS/POSER/wiki/Usage)
