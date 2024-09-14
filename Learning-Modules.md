@@ -15,6 +15,13 @@ This module explores how accuracy can be affected by various factors in underwat
 - **Systematic Errors:** Investigate the impact of unmodeled refractive effects, such as entrance pupil (EP) offset and its effects on image accuracy.
 - **Simulated Experiments:** Perform simulations with wide-angle lenses and flat ports to observe errors in 3D reconstruction. Analyze results from a nadir network to understand the impact of systematic errors on measurement accuracy.
 
+<p float="left">
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image24.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image25.png" height="200" />
+</p>
+
+*3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
+
 ### 3. **Dive Safety Training** 🏊‍♂️
 
 The Dive Safety Training module focuses on ensuring safe SCUBA diving practices during underwater photogrammetry surveys. This module covers:
