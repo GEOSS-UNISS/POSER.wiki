@@ -9,10 +9,10 @@
 - [📚 Usage](https://github.com/GEOSS-UNISS/POSER/wiki/Usage)
 
 ### [Underwater Photogrammetry Concepts](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts) 🌊
-- [🔬 Refraction and Ports](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#1-refraction-and-ports)
-- [🌫️ Water Turbidity and Contrast](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#2-water-turbidity-and-contrast)
-- [💧 Water Caustics](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#3-water-caustics)
-- [📷 Camera Calibration](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#4-camera-calibration)
+- [🔬 Refraction and Ports](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#1-refraction-and-ports-)
+- [🌫️ Water Turbidity and Contrast](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#2-water-turbidity-and-contrast-%EF%B8%8F)
+- [💧 Water Caustics](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#3-water-caustics-)
+- [📷 Camera Calibration](https://github.com/GEOSS-UNISS/POSER/wiki/Underwater-Photogrammetry-Concepts#4-camera-calibration-)
 
 ### [Learning Modules](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules) 🧠
 - [📏 Imaging Basics](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#1-imaging-basics)
