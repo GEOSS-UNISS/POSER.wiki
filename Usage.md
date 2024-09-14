@@ -1,5 +1,13 @@
 ## Usage 📚
 
+<p float="center">
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image6.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image7.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image8.png" height="200" />
+</p>
+
+*3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
+
 POSER is designed to help students, researchers, and professionals simulate underwater photogrammetry environments, learn essential techniques, and conduct research experiments. Follow the steps below to get started with the POSER simulator.
 
 ### 1. **Setting Up POSER** 🛠️
