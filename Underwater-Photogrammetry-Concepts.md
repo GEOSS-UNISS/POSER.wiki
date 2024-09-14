@@ -7,8 +7,8 @@ Refraction plays a significant role in underwater imaging, as the interface betw
 - **Flat Ports:** Cause light to bend, introducing distortions and chromatic aberrations, especially near the image edges. They are modeled with the Index of Refraction (IOR) for air, glass, and water.
 <p float="left">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image11.png" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image12.jpeg" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image13.jpeg" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image12.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image13.png" height="200" />
 </p>
 - **Dome Ports:** Minimize distortion but create field curvature, impacting image sharpness across the frame. The entrance pupil (EP) positioning is crucial for avoiding misalignments that degrade image quality.
 <p float="left">
@@ -19,8 +19,8 @@ Refraction plays a significant role in underwater imaging, as the interface betw
 - **Cylindrical Ports:** Commonly used in small ROVs (Remotely Operated Vehicles), cylindrical ports introduce more complex distortions such as astigmatism and field curvature.
 <p float="left">
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image17.png" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image18.jpeg" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image19.jpeg" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image18.png" height="200" />
+  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image19.png" height="200" />
 </p>
 
 POSER allows users to experiment with these port types and evaluate their impact on image accuracy and quality. The simulation also considers the effect of refraction on 3D reconstructions in underwater environments.
