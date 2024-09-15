@@ -23,14 +23,9 @@ Water quality has a direct influence on image clarity, contrast, and color. In u
 - **Scattering and Backscattering:** Affect the contrast and clarity of underwater images. The more turbid the water, the lower the contrast due to light diffusion.
 - **Selective Wavelength Absorption:** Water absorbs different light wavelengths at varying rates, leading to color shifts. For example, blue hues dominate in tropical waters, while green hues are more common in lake environments.
 
-<p float="left">
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image20.png" width="400" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image21.png" width="400" />
-</p>
-<p float="left">
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image22.jpeg" width="400" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image23.jpeg" width="400" />
-</p>
+|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image20.png" width="400" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image21.png" width="400" />|
+|-|-|
+|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image22.jpeg" width="400" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image23.jpeg" width="400" />|
 
 *Example of reduced contrast due to wavelength selective absorption and scattering.*
 
