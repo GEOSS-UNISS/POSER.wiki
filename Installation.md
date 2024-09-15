@@ -5,4 +5,4 @@
    
 2. **Clone the POSER Repository**
    ```bash
-   git clone https://github.com/yourusername/poser.git
+   git clone https://github.com/GEOSS-UNISS/POSER.git
