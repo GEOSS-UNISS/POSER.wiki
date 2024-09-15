@@ -1,6 +1,6 @@
 ---
 
-## POSER: Open Source Simulation Platform for Underwater Photogrammetry 🐠📷
+## POSER: oPen sOurce Simulation for tEaching and tRaining in Underwater Photogrammetry 🐠📷
 
 - [🌐 Project GitHub](https://github.com/GEOSS-UNISS/POSER)  
 - [🤝 Contributing Guidelines](https://github.com/GEOSS-UNISS/POSER/wiki/Contributing)  
