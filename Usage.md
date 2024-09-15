@@ -1,10 +1,7 @@
 ## Usage 📚
 
-<p float="center">
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image6.png" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image7.png" height="200" />
-  <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image8.png" height="200" />
-</p>
+|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image6.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image7.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image8.png" height="200" />|
+|-|-|-|
 
 POSER is designed to help students, researchers, and professionals simulate underwater photogrammetry environments, learn essential techniques, and conduct research experiments. Follow the steps below to get started with the POSER simulator.
 
