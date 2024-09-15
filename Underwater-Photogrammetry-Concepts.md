@@ -28,6 +28,14 @@ Refraction plays a significant role in underwater imaging, as the interface betw
   <img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image19.png" height="200" />
 </p>
 
+| SIFT                                                  | DISK                                                    | IMAGES ORIENTATION                                        | DENSE WITH ROMA                                     |
+| ----------------------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------- |
+| <img src='docs/assets/matches_sift.gif' height="100"> | <img src='docs/assets/matches_joined.gif' height="100"> | <img src='docs/assets/orientation_deep.gif' height="100"> | <img src='docs/assets/roma_dense.gif' height="100"> |
+
+| SIFT                                                  | SUPERGLUE                                                 |
+| ----------------------------------------------------- | --------------------------------------------------------- |
+| <img src='docs/assets/temple_rsift.gif' height="165"> | <img src='docs/assets/temple_superglue.gif' height="165"> |
+
 POSER allows users to experiment with these port types and evaluate their impact on image accuracy and quality. The simulation also considers the effect of refraction on 3D reconstructions in underwater environments.
 
 ### 2. **Water Turbidity and Contrast** 🌫️
