@@ -11,8 +11,9 @@ Refraction plays a significant role in underwater imaging, as the interface betw
 
 - **Cylindrical Ports:** Commonly used in small ROVs (Remotely Operated Vehicles), cylindrical ports introduce more complex distortions such as astigmatism and field curvature.                   
 
-|-|-|-|-|
+
 |Flat (EP off the planar surface)|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image11.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image12.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image13.png" height="200" />|
+|-|-|-|-|
 |Dome (EP uncentered Backward)|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image14.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image15.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image16.png" height="200" />|
 |Cylinder (EP off-axis forward)|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image17.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image18.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image19.png" height="200" />|
 
