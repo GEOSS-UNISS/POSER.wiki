@@ -47,7 +47,7 @@ Please adhere to our [Code of Conduct](link-to-code-of-conduct) when participati
 
 ### Reporting Issues
 
-If you encounter any bugs or issues, please [open an issue](link-to-issues-page) on GitHub. Provide as much detail as possible to help us address the problem efficiently.
+If you encounter any bugs or issues, please [open an issue](https://github.com/GEOSS-UNISS/POSER/issues/new/choose) on GitHub. Provide as much detail as possible to help us address the problem efficiently.
 
 ### Getting Help
 
