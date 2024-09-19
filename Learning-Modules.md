@@ -42,9 +42,8 @@ The Dive Safety Training module focuses on ensuring safe SCUBA diving practices 
 - **Dive Planning:** Learn to plan dives based on depth, time, and breathing gas consumption. Use POSER’s Python API to export dive profiles and analyze them using dive logging software like Subsurface.
 - **Real-World Scenarios:** Examine simulated dive profiles for specific underwater surveys to ensure safety and gas consumption efficiency. This includes planning dives with optimal tank sizes and ascent rates.
 
-|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image26.png" height="300" />|
-|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image30.png" height="300" />|
-|-|
+<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image26.png" width="1200" /><br>
+<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image30.png" width="1200" />
 
 *3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
 
