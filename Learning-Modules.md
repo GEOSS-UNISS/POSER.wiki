@@ -9,6 +9,9 @@ The Imaging Basics module introduces fundamental concepts in underwater photogra
 - **Camera Sensor and Lens Selection:** Learn how to choose appropriate camera settings to achieve desired GSD and image detail.
 - **Interactive Exercises:** Engage with precompiled Blender files to adjust camera distance and observe changes in GSD and image resolution. This hands-on exercise uses real-world examples, such as coral reef models from the Moorea Idea Project, to demonstrate concepts.
 
+|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image24.png" height="300" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image25.png" height="300" />|
+|-|-|
+
 |<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image9.png" height="300" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image10.png" height="300" />|
 |-|-|
 
@@ -19,9 +22,6 @@ The Imaging Basics module introduces fundamental concepts in underwater photogra
 This module explores how accuracy can be affected by various factors in underwater photogrammetry. Users will learn about:
 - **Systematic Errors:** Investigate the impact of unmodeled refractive effects, such as entrance pupil (EP) offset and its effects on image accuracy.
 - **Simulated Experiments:** Perform simulations with wide-angle lenses and flat ports to observe errors in 3D reconstruction. Analyze results from a nadir network to understand the impact of systematic errors on measurement accuracy.
-
-|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image24.png" height="300" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image25.png" height="300" />|
-|-|-|
 
 *3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
 
