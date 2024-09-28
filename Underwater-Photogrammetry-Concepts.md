@@ -1,15 +1,18 @@
 ## Underwater Photogrammetry Concepts 🌊
 
-POSER is designed to introduce users to the critical aspects of underwater photogrammetry. These concepts form the foundation for capturing accurate, high-quality underwater images and 3D reconstructions.
+The refractive effects introduced by water and the ports used in the waterproof housings are among the most important differences encountered in underwater photogrammetry with respect to terrestrial and aerial photogrammetry. These affect the geometry of recorded images and thus may strongly influence the accuracy of 3D measurements. 
+POSER is designed to introduce users to the critical aspects of underwater photogrammetry. These concepts form the foundation for capturing  high-quality underwater images and deliver accurate 3D reconstructions.
+
+POSER builds upon first experiences made in Giuseffi (2020), adding rigorous yet flexible modelling of water-air-glass interfaces in Blender (Nakath et al., 2022) and extending the analyses to optical aberrations.
 
 ### 1. **Refraction and Ports** 🔬
-Refraction plays a significant role in underwater imaging, as the interface between air, water, and the camera's port distorts light paths. POSER simulates the following port types to study their effects on image geometry and focus:
+Refraction plays a significant role in underwater imaging, as the interface between air, water, and the camera's port deflects light paths. POSER simulates the following port types to study their effects on image geometry, focus, and image aberrations:
 
-- **Flat Ports:** Cause light to bend, introducing distortions and chromatic aberrations, especially near the image edges. They are modeled with the Index of Refraction (IOR) for air, glass, and water.
+- **Flat Ports:** Cause light to bend, introducing pincushion distortions and chromatic aberrations and astigmatism, especially near the image edges for wide angle lenses. They reduce the field of view of the camera that is limited by total internal reflection (maximum about 97 degrees).
 
-- **Dome Ports:** Minimize distortion but create field curvature, impacting image sharpness across the frame. The entrance pupil (EP) positioning is crucial for avoiding misalignments that degrade image quality.
+- **Dome Ports:** When correctly set up do not introduce image distortions and keep the field of view of the lens but suffer from Petzval field curvature, impacting image sharpness especialy at the corners. The entrance pupil (EP) of the lens must be concentric to the center of the spherical surface to minimize the effect of refraction.
 
-- **Cylindrical Ports:** Commonly used in small ROVs (Remotely Operated Vehicles), cylindrical ports introduce more complex distortions such as astigmatism and field curvature.                   
+- **Cylindrical Ports:** Sometimes used in small ROVs (Remotely Operated Vehicles), cylindrical ports introduce more complex distortions such as astigmatism, field curvature, and affine.                   
 
 
 |Flat (EP off the planar surface)|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image11.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image12.png" height="200" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image13.png" height="200" />|
@@ -43,7 +46,7 @@ Users can adjust the water environment and lighting conditions in POSER to obser
 ### 4. **Camera Calibration** 📷
 Camera calibration is essential for accurate photogrammetric measurements. POSER allows users to practice calibrating different cameras, including those with flat, dome, and cylindrical ports. Key calibration concepts include:
 - **Interior and Additional Calibration Parameters:** Test the impact of different camera configurations on calibration accuracy, including focal length, lens distortion, and sensor alignment.
-- **Checkerboard and 3D Calibration Objects:** Perform calibration using traditional planar checkerboards or 3D test objects to fine-tune camera parameters for underwater use.
+- **Checkerboard and 3D Calibration Objects:** Perform camera calibration using traditional planar checkerboards or 3D test objects to determine camera parameters for underwater use.
 - **Systematic Errors:** Simulate and analyze the systematic errors introduced by unmodeled refractive effects, such as entrance pupil misalignment or non-optimal camera setups.
 
 POSER provides an interactive platform to experiment with calibration methods, assess image quality, and understand how underwater environments influence camera performance.
