@@ -43,7 +43,7 @@ Water caustics are dynamic light patterns created when light refracts and reflec
 
 Users can adjust the water environment and lighting conditions in POSER to observe how water caustics affect underwater and through-water imaging.
 
-|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image29.png" height="450" />|
+|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image29.png" height="550" />|
 |-|
 
 *Simulation of an image of a shallow underwater archeological site with Roman columns generated through the water as if the image was acquired by a UAV. The image displays typical distortions and water caustics caused by waves.*
