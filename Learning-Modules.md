@@ -32,10 +32,6 @@ This module explores how accuracy can be affected by various factors in underwat
 
 *3D deformations caused by a flat port with nadir network.*
 
-|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image29.png" height="300" />|
-|-|
-
-*Simulation of an image of a shallow underwater archeological site with Roman columns generated through the water as if the image was acquired by a UAV. The image displays typical distortions and water caustics caused by waves.*
 
 ### 3. **Dive Safety Training** 🏊‍♂️
 
