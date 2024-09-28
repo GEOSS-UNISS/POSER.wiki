@@ -11,6 +11,7 @@ The Imaging Basics module introduces fundamental concepts in underwater photogra
 
 |<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image24.png" height="300" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image25.png" height="300" />|
 |-|-|
+
 *3D model of a coral reef plot in Moorea, French Polynesia, used in POSER to interactively teach underwater photogrammetry fundamentals such as GSD, overlap, and side lap.*
 
 |<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image9.png" height="300" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image10.png" height="300" />|
