@@ -43,6 +43,14 @@ Water caustics are dynamic light patterns created when light refracts and reflec
 
 Users can adjust the water environment and lighting conditions in POSER to observe how water caustics affect underwater and through-water imaging.
 
+|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image29.png" height="350" />|
+|-|
+
+*Simulation of an image of a shallow underwater archeological site with Roman columns generated through the water as if the image was acquired by a UAV. The image displays typical distortions and water caustics caused by waves.*
+
+
+
+
 ### 4. **Camera Calibration** 📷
 Camera calibration is essential for accurate photogrammetric measurements. POSER allows users to practice calibrating different cameras, including those with flat, dome, and cylindrical ports. Key calibration concepts include:
 - **Interior and Additional Calibration Parameters:** Test the impact of different camera configurations on calibration accuracy, including focal length, lens distortion, and sensor alignment.
