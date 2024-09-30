@@ -8,7 +8,7 @@ POSER builds upon first experiences made in Giuseffi (2020), adding rigorous yet
 ### 1. **Refraction and Ports** 🔬
 Refraction plays a significant role in underwater imaging, as the interface between air, water, and the camera's port deflects light paths. POSER simulates the following port types to study their effects on image geometry, focus, and image aberrations:
 
-- **Flat Ports:** Cause light to bend, introducing pincushion distortions and chromatic aberrations and astigmatism, especially near the image edges for wide angle lenses. They reduce the field of view of the camera that is limited by total internal reflection (maximum about 97 degrees).
+- **Flat Ports:** Cause light to bend, introducing pincushion distortions and chromatic aberrations and astigmatism, especially near the image edges for wide angle lenses. They reduce the field of view (FOV) of the camera that is limited by total internal reflection (maximum value of about 97 degrees).
 
 - **Dome Ports:** When correctly set up do not introduce image distortions and keep the field of view of the lens but suffer from Petzval field curvature, impacting image sharpness especialy at the corners. The entrance pupil (EP) of the lens must be concentric to the center of the spherical surface to minimize the effect of refraction.
 
