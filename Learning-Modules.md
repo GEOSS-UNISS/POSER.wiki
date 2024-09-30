@@ -4,7 +4,7 @@ POSER offers a variety of learning modules designed to enhance understanding and
 
 ### 1. **Imaging Basics** 📏
 
-The Imaging Basics module introduces fundamental concepts in underwater photogrammetry. It covers how image scale affects detail visibility and the impact of camera settings on 3D reconstruction accuracy. Key learning objectives include:
+The Imaging Basics module introduces fundamental concepts in underwater photogrammetry. It covers how image scale affects detail visibility and spatial resolution as well as the impact of camera settings on 3D reconstruction accuracy. Key learning objectives include:
 - **Ground Sample Distance (GSD):** Understand how GSD is influenced by camera sensor, lens, and distance from the subject.
 - **Camera Sensor and Lens Selection:** Learn how to choose appropriate camera settings to achieve desired GSD and image detail.
 - **Interactive Exercises:** Engage with precompiled Blender files to adjust camera distance and observe changes in GSD and image resolution. This hands-on exercise uses real-world examples, such as coral reef models from the Moorea Idea Project, to demonstrate concepts.
