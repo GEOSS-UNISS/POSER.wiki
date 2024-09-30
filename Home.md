@@ -19,6 +19,7 @@
 - [🏊‍♂️ Dive Safety Training](https://github.com/GEOSS-UNISS/POSER/wiki/Learning-Modules#3-dive-safety-training)
 
 ### Additional Information
+- [   Blender](https://www.blender.org/)
 - [🤝 Contributing](https://github.com/GEOSS-UNISS/POSER/wiki/Contributing)
 - [📜 License](https://github.com/GEOSS-UNISS/POSER/wiki/License)
 - [🙏 Acknowledgements](https://github.com/GEOSS-UNISS/POSER/wiki/Acknowledgements)
