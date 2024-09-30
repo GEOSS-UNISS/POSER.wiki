@@ -12,7 +12,7 @@ Refraction plays a significant role in underwater imaging, as the interface betw
 
 - **Dome Ports:** When correctly set up do not introduce image distortions and keep the field of view of the lens unchanged but suffer from Petzval field curvature, impacting image sharpness especialy at the corners. The entrance pupil (EP) of the lens must be concentric to the center of the spherical surface to minimize the effect of refraction.
 
-- **Cylindrical Ports:** Sometimes used in small ROVs (Remotely Operated Vehicles), cylindrical ports introduce more complex distortions and aberrationis such as astigmatism, field curvature, and affine.                   
+- **Cylindrical Ports:** Sometimes used in small ROVs (Remotely Operated Vehicles), cylindrical ports introduce more complex distortions and aberrations such as astigmatism, field curvature, and affine.                   
 
 
 |Flat (EP off the planar surface)|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image11.png" height="150" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image12.png" height="150" />|<img src="https://github.com/GEOSS-UNISS/POSER/blob/main/Wiki/Images/image13.png" height="150" />|
