@@ -22,4 +22,5 @@
 - [<img src="https://raw.githubusercontent.com/GEOSS-UNISS/POSER/refs/heads/main/Wiki/Images/blender_logo.png" height="22" />](https://www.blender.org/)
 - [🤝 Contributing](https://github.com/GEOSS-UNISS/POSER/wiki/Contributing)
 - [📜 License](https://github.com/GEOSS-UNISS/POSER/wiki/License)
+- [📖 References](https://github.com/GEOSS-UNISS/POSER/wiki/References)
 - [🙏 Acknowledgements](https://github.com/GEOSS-UNISS/POSER/wiki/Acknowledgements)
